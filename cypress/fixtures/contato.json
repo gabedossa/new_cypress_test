@@ -1,0 +1,10 @@
+{
+  "name": "Contato Teste Cypress",
+  "email": "teste.cypress@ebac.com.br",
+  "phone": "11987654321",
+  "editado": {
+    "name": "Contato Editado Cypress",
+    "email": "editado.cypress@ebac.com.br",
+    "phone": "21912345678"
+  }
+}

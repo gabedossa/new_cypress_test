@@ -1,0 +1,13 @@
+{
+  "name": "ebac-agenda-contatos-cypress",
+  "version": "1.0.0",
+  "description": "Testes E2E com Cypress para a Agenda de Contatos (EBAC)",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
